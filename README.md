@@ -111,6 +111,41 @@ cd frontend && npm test && npm run typecheck
 
 Configuration is via environment variables; see [`.env.example`](.env.example).
 
+## Play it like production (one machine)
+`compose.prod.yml` runs the app the way a deployment would: PostgreSQL, the Rails API in **production mode**, and
+**nginx** serving the minified frontend and proxying `/api`. Everything is on one origin, http://localhost:8080. Only
+nginx is exposed; the database and API are reachable only from inside the Docker network.
+
+```sh
+docker compose -f compose.prod.yml up -d --build   # http://localhost:8080
+docker compose -f compose.prod.yml down            # stop; the leaderboard is kept
+docker compose -f compose.prod.yml down -v         # stop AND DELETE the leaderboard
+```
+It uses its own Docker volumes (`lamaquinita-play_pgdata`, `lamaquinita-play_appdata`), separate from the development stack.
+Set `WEB_PORT` to use another port. The first start creates and seeds the database (`bin/docker-entrypoint`) and generates a random
+`SECRET_KEY_BASE`, kept in the `appdata` volume. That generated-secret shortcut is for this local stack only; a real deployment must
+set `SECRET_KEY_BASE` (or `RAILS_MASTER_KEY`), a strong `POSTGRES_PASSWORD`, run behind HTTPS (leave `FORCE_SSL` at its default of `true`),
+and use a shared store (Redis or Solid Cache) for rate limiting if it runs more than one Rails process.
+
+### One-click launcher
+For someone who just wants to play, with nothing but Docker Desktop installed:
+
+| OS | Start | What it does |
+|---|---|---|
+| Windows | double-click **`Play La Maquinita.bat`** | starts Docker Desktop if needed, builds and starts the stack, opens the browser |
+| macOS / Linux | `scripts/play.sh` | same |
+
+- **Closing the browser tab (or the browser) stops the app.** The page sends a heartbeat every 5 seconds (and a "bye" when it
+  closes); the launcher watches it and runs `docker compose down` about 8 seconds after the last tab closes (up to 90 seconds if
+  the browser is killed). Reloading the page doesn't stop it.
+- **The leaderboard persists** in the `pgdata` volume across stops and restarts. The scripts never delete it.
+- The first run downloads and builds everything (several minutes). Later runs start in seconds.
+- If you close the launcher window while the app is running, double-click **`Stop La Maquinita.bat`** (or run the `down` command above).
+- Requirements: Docker Desktop (on Windows, with WSL 2 enabled, which its installer sets up). The code must stay in a folder the user can write to.
+
+The heartbeat exists only when the frontend is built with `VITE_PRESENCE_HEARTBEAT=true` (set in `compose.prod.yml`), and the server
+only reports it (`GET /api/presence`); the launcher script does the stopping.
+
 ## Tests
 ```sh
 cd backend && bundle exec rspec

@@ -1,0 +1,60 @@
+# Production-like stack on ONE machine: PostgreSQL + Rails (production mode) + nginx serving the built frontend.
+#   docker compose -f compose.prod.yml up -d --build   ->  http://localhost:8080
+# The leaderboard lives in the named volume "pgdata". `down` keeps it; `down -v` DELETES it.
+# For the one-click launcher that also stops the app when the tab closes, see scripts/play.*.
+name: lamaquinita-play
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: lamaquinita
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-lamaquinita}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lamaquinita"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    # No published ports: only the backend container can reach the database.
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      RAILS_ENV: production
+      DATABASE_HOST: db
+      DATABASE_USER: lamaquinita
+      DATABASE_PASSWORD: ${POSTGRES_PASSWORD:-lamaquinita}
+      FORCE_SSL: "false"                 # plain HTTP on localhost
+      GENERATE_SECRET_KEY_BASE: "true"   # random secret kept in the "appdata" volume; set SECRET_KEY_BASE yourself elsewhere
+      RAILS_LOG_LEVEL: ${RAILS_LOG_LEVEL:-info}
+    volumes:
+      - appdata:/rails/storage
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:3000/up"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+      start_period: 10s
+
+  web:
+    build:
+      context: ./frontend
+      args:
+        VITE_PRESENCE_HEARTBEAT: "true"  # the page reports it is open, so scripts/play.* can stop the app when it closes
+    restart: unless-stopped
+    ports:
+      - "${WEB_PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  appdata:

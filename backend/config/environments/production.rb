@@ -1,5 +1,13 @@
 require "active_support/core_ext/integer/time"
 
+# Local single-machine stack only (compose.prod.yml sets GENERATE_SECRET_KEY_BASE=true): create a random secret on
+# first boot and keep it in the persistent storage volume. Real deployments must set SECRET_KEY_BASE themselves.
+if ENV["SECRET_KEY_BASE"].blank? && ENV["GENERATE_SECRET_KEY_BASE"] == "true"
+  secret_file = Rails.root.join("storage/secret_key_base")
+  File.write(secret_file, SecureRandom.hex(64)) unless secret_file.exist? && secret_file.size > 0
+  ENV["SECRET_KEY_BASE"] = File.read(secret_file).strip
+end
+
 Rails.application.configure do
   # Settings specified here will take precedence over those in config/application.rb.
 

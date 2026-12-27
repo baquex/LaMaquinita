@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+
+# Create/migrate the database and make sure the game catalog exists (both are idempotent).
+if [ "$1" = "bin/rails" ] && [ "$2" = "server" ]; then
+  bin/rails db:prepare db:seed
+fi
+
+exec "$@"

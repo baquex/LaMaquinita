@@ -4,3 +4,6 @@ tmp/*
 storage/*
 config/*.key
 vendor/bundle
+spec
+.github
+Dockerfile*
