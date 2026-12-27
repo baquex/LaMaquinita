@@ -1,0 +1,369 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-11 21:34-0600\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: en\n"
+
+#: src/pages/GamePage.tsx
+msgid "← Back to games"
+msgstr "← Back to games"
+
+#: src/components/GameCard.tsx
+msgid "Available"
+msgstr "Available"
+
+#: src/games/shared/GameOverlay.tsx
+#: src/pages/NotFoundPage.tsx
+msgid "Back to games"
+msgstr "Back to games"
+
+#: src/games/core/registry.ts
+msgid "Best combo"
+msgstr "Best combo"
+
+#: src/games/core/registry.ts
+msgid "Big paddle"
+msgstr "Big paddle"
+
+#: src/games/core/registry.ts
+msgid "Breakout"
+msgstr "Breakout"
+
+#: src/games/core/registry.ts
+msgid "Bricks destroyed"
+msgstr "Bricks destroyed"
+
+#: src/i18n/errors.ts
+msgid "Can't reach the server. Check your connection and try again."
+msgstr "Can't reach the server. Check your connection and try again."
+
+#: src/components/ScoreSubmission.tsx
+msgid "Checking your score…"
+msgstr "Checking your score…"
+
+#: src/pages/HomePage.tsx
+msgid "Choose your game"
+msgstr "Choose your game"
+
+#: src/components/GameCard.tsx
+#: src/pages/GamePage.tsx
+msgid "Coming Soon"
+msgstr "Coming Soon"
+
+#: src/games/core/registry.ts
+msgid "Cross the road and the river."
+msgstr "Cross the road and the river."
+
+#: src/games/core/registry.ts
+msgid "Defend Earth from the alien armada."
+msgstr "Defend Earth from the alien armada."
+
+#: src/games/core/registry.ts
+msgid "Eat the dots, avoid the ghosts."
+msgstr "Eat the dots, avoid the ghosts."
+
+#: src/components/ScoreSubmission.tsx
+msgid "Enter your name"
+msgstr "Enter your name"
+
+#: src/pages/GamePage.tsx
+msgid "Exit fullscreen"
+msgstr "Exit fullscreen"
+
+#: src/games/core/registry.ts
+msgid "Fast ball"
+msgstr "Fast ball"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Final score"
+msgstr "Final score"
+
+#: src/games/core/registry.ts
+msgid "Frogger"
+msgstr "Frogger"
+
+#: src/pages/GamePage.tsx
+msgid "Fullscreen"
+msgstr "Fullscreen"
+
+#: src/pages/GamePage.tsx
+msgid "Game area"
+msgstr "Game area"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Game Over"
+msgstr "Game Over"
+
+#: src/components/Header.tsx
+msgid "Games"
+msgstr "Games"
+
+#: src/games/core/registry.ts
+msgid "Hop across traffic and logs to reach home."
+msgstr "Hop across traffic and logs to reach home."
+
+#: src/pages/GamePage.tsx
+msgid "How to play"
+msgstr "How to play"
+
+#: src/components/LocaleSelector.tsx
+msgid "Language"
+msgstr "Language"
+
+#: src/games/core/registry.ts
+msgid "Laser"
+msgstr "Laser"
+
+#: src/pages/GamePage.tsx
+msgid "Level"
+msgstr "Level"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Level complete!"
+msgstr "Level complete!"
+
+#: src/games/core/registry.ts
+msgid "Levels completed"
+msgstr "Levels completed"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Life lost"
+msgstr "Life lost"
+
+#: src/pages/GamePage.tsx
+msgid "Lives"
+msgstr "Lives"
+
+#: src/components/AsyncView.tsx
+#: src/games/shared/GameOverlay.tsx
+msgid "Loading…"
+msgstr "Loading…"
+
+#: src/games/core/registry.ts
+msgid "Move and shoot to stop the invasion."
+msgstr "Move and shoot to stop the invasion."
+
+#: src/games/core/registry.ts
+msgid "Move the paddle with the arrow keys, A/D, the mouse or by dragging on a touch screen. Launch the ball with Space, a click or a tap. Catch blue capsules for power-ups and avoid the red ones!"
+msgstr "Move the paddle with the arrow keys, A/D, the mouse or by dragging on a touch screen. Launch the ball with Space, a click or a tap. Catch blue capsules for power-ups and avoid the red ones!"
+
+#: src/games/core/registry.ts
+msgid "Move your paddle to return the ball."
+msgstr "Move your paddle to return the ball."
+
+#: src/games/core/registry.ts
+msgid "Multiball"
+msgstr "Multiball"
+
+#: src/i18n/errors.ts
+msgid "Names can have up to 20 characters."
+msgstr "Names can have up to 20 characters."
+
+#: src/i18n/errors.ts
+msgid "Names can't contain < or >."
+msgstr "Names can't contain < or >."
+
+#: src/components/ScoreSubmission.tsx
+msgid "New high score! You're number {rank}."
+msgstr "New high score! You're number {rank}."
+
+#: src/components/Leaderboard.tsx
+msgid "No scores yet. Be the first!"
+msgstr "No scores yet. Be the first!"
+
+#: src/games/core/registry.ts
+msgid "Pac-Man"
+msgstr "Pac-Man"
+
+#: src/pages/NotFoundPage.tsx
+msgid "Page not found"
+msgstr "Page not found"
+
+#: src/pages/GamePage.tsx
+msgid "Pause"
+msgstr "Pause"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Paused"
+msgstr "Paused"
+
+#: src/components/GameCard.tsx
+msgid "Play"
+msgstr "Play"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Play Again"
+msgstr "Play Again"
+
+#: src/i18n/errors.ts
+msgid "Please check your name and try again."
+msgstr "Please check your name and try again."
+
+#: src/i18n/errors.ts
+msgid "Please enter a name."
+msgstr "Please enter a name."
+
+#: src/games/core/registry.ts
+msgid "Pong"
+msgstr "Pong"
+
+#: src/games/core/registry.ts
+msgid "Power-ups collected"
+msgstr "Power-ups collected"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Press “Start New Game” to begin"
+msgstr "Press “Start New Game” to begin"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Press Space or tap to launch"
+msgstr "Press Space or tap to launch"
+
+#: src/games/shared/GameOverlay.tsx
+#: src/pages/GamePage.tsx
+msgid "Resume"
+msgstr "Resume"
+
+#: src/games/core/registry.ts
+msgid "Rotate and move the falling pieces to complete lines."
+msgstr "Rotate and move the falling pieces to complete lines."
+
+#: src/pages/GamePage.tsx
+msgid "Score"
+msgstr "Score"
+
+#: src/components/ScoreSubmission.tsx
+msgid "Score saved! You're number {rank} on the leaderboard."
+msgstr "Score saved! You're number {rank} on the leaderboard."
+
+#: src/games/core/registry.ts
+msgid "Small paddle"
+msgstr "Small paddle"
+
+#: src/games/core/registry.ts
+msgid "Smash every brick with your paddle and ball. Don't let the ball fall!"
+msgstr "Smash every brick with your paddle and ball. Don't let the ball fall!"
+
+#: src/i18n/errors.ts
+msgid "Something went wrong on our side. Please try again."
+msgstr "Something went wrong on our side. Please try again."
+
+#: src/i18n/errors.ts
+msgid "Something went wrong. Please try again."
+msgstr "Something went wrong. Please try again."
+
+#: src/pages/GamePage.tsx
+msgid "Sound: Off"
+msgstr "Sound: Off"
+
+#: src/pages/GamePage.tsx
+msgid "Sound: On"
+msgstr "Sound: On"
+
+#: src/games/core/registry.ts
+msgid "Space Invaders"
+msgstr "Space Invaders"
+
+#: src/games/core/registry.ts
+msgid "Stack falling blocks and clear lines."
+msgstr "Stack falling blocks and clear lines."
+
+#: src/pages/GamePage.tsx
+msgid "Start New Game"
+msgstr "Start New Game"
+
+#: src/games/core/registry.ts
+msgid "Steer through the maze and avoid the ghosts."
+msgstr "Steer through the maze and avoid the ghosts."
+
+#: src/components/ScoreSubmission.tsx
+msgid "Submit score"
+msgstr "Submit score"
+
+#: src/games/core/registry.ts
+msgid "Tetris"
+msgstr "Tetris"
+
+#: src/i18n/errors.ts
+msgid "That request was not valid."
+msgstr "That request was not valid."
+
+#: src/games/shared/GameOverlay.tsx
+msgid "The game could not be loaded. Please reload the page."
+msgstr "The game could not be loaded. Please reload the page."
+
+#: src/games/core/registry.ts
+msgid "The original arcade duel."
+msgstr "The original arcade duel."
+
+#: src/i18n/errors.ts
+msgid "This game isn't available yet."
+msgstr "This game isn't available yet."
+
+#: src/i18n/errors.ts
+msgid "This game was already recorded."
+msgstr "This game was already recorded."
+
+#: src/i18n/errors.ts
+msgid "This game wasn't recorded, so its score can't go on the leaderboard."
+msgstr "This game wasn't recorded, so its score can't go on the leaderboard."
+
+#: src/i18n/errors.ts
+msgid "This score can't be submitted yet."
+msgstr "This score can't be submitted yet."
+
+#: src/i18n/errors.ts
+msgid "This score can't be submitted."
+msgstr "This score can't be submitted."
+
+#: src/i18n/errors.ts
+msgid "This score was already submitted."
+msgstr "This score was already submitted."
+
+#: src/games/core/registry.ts
+msgid "Time (seconds)"
+msgstr "Time (seconds)"
+
+#: src/i18n/errors.ts
+msgid "Too many requests. Please wait a moment and try again."
+msgstr "Too many requests. Please wait a moment and try again."
+
+#: src/components/Leaderboard.tsx
+msgid "Top 5"
+msgstr "Top 5"
+
+#: src/components/AsyncView.tsx
+#: src/components/ScoreSubmission.tsx
+msgid "Try again"
+msgstr "Try again"
+
+#: src/i18n/errors.ts
+msgid "We couldn't find that."
+msgstr "We couldn't find that."
+
+#: src/games/shared/GameOverlay.tsx
+msgid "You win!"
+msgstr "You win!"
+
+#: src/components/ScoreSubmission.tsx
+msgid "Your name"
+msgstr "Your name"
+
+#: src/i18n/errors.ts
+msgid "Your score couldn't be verified, so it can't be added to the leaderboard."
+msgstr "Your score couldn't be verified, so it can't be added to the leaderboard."
+
+#: src/components/ScoreSubmission.tsx
+msgid "Your score didn't make the top 5. Keep trying!"
+msgstr "Your score didn't make the top 5. Keep trying!"
+
+#: src/i18n/errors.ts
+msgid "Your score no longer makes the top 5."
+msgstr "Your score no longer makes the top 5."
+
+#: src/i18n/errors.ts
+msgid "Your session expired. Please try again."
+msgstr "Your session expired. Please try again."

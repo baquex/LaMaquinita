@@ -1,0 +1,369 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-11 21:34-0600\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: es-MX\n"
+
+#: src/pages/GamePage.tsx
+msgid "← Back to games"
+msgstr "← Volver a los juegos"
+
+#: src/components/GameCard.tsx
+msgid "Available"
+msgstr "Disponible"
+
+#: src/games/shared/GameOverlay.tsx
+#: src/pages/NotFoundPage.tsx
+msgid "Back to games"
+msgstr "Volver a los juegos"
+
+#: src/games/core/registry.ts
+msgid "Best combo"
+msgstr "Mejor combo"
+
+#: src/games/core/registry.ts
+msgid "Big paddle"
+msgstr "Paleta grande"
+
+#: src/games/core/registry.ts
+msgid "Breakout"
+msgstr "Breakout"
+
+#: src/games/core/registry.ts
+msgid "Bricks destroyed"
+msgstr "Ladrillos destruidos"
+
+#: src/i18n/errors.ts
+msgid "Can't reach the server. Check your connection and try again."
+msgstr "No se pudo conectar con el servidor. Revisa tu conexión e inténtalo de nuevo."
+
+#: src/components/ScoreSubmission.tsx
+msgid "Checking your score…"
+msgstr "Verificando tu puntuación…"
+
+#: src/pages/HomePage.tsx
+msgid "Choose your game"
+msgstr "Elige tu juego"
+
+#: src/components/GameCard.tsx
+#: src/pages/GamePage.tsx
+msgid "Coming Soon"
+msgstr "Próximamente"
+
+#: src/games/core/registry.ts
+msgid "Cross the road and the river."
+msgstr "Cruza la calle y el río."
+
+#: src/games/core/registry.ts
+msgid "Defend Earth from the alien armada."
+msgstr "Defiende la Tierra de la flota alienígena."
+
+#: src/games/core/registry.ts
+msgid "Eat the dots, avoid the ghosts."
+msgstr "Come los puntos y evita a los fantasmas."
+
+#: src/components/ScoreSubmission.tsx
+msgid "Enter your name"
+msgstr "Escribe tu nombre"
+
+#: src/pages/GamePage.tsx
+msgid "Exit fullscreen"
+msgstr "Salir de pantalla completa"
+
+#: src/games/core/registry.ts
+msgid "Fast ball"
+msgstr "Pelota rápida"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Final score"
+msgstr "Puntuación final"
+
+#: src/games/core/registry.ts
+msgid "Frogger"
+msgstr "Frogger"
+
+#: src/pages/GamePage.tsx
+msgid "Fullscreen"
+msgstr "Pantalla completa"
+
+#: src/pages/GamePage.tsx
+msgid "Game area"
+msgstr "Área de juego"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Game Over"
+msgstr "Fin del juego"
+
+#: src/components/Header.tsx
+msgid "Games"
+msgstr "Juegos"
+
+#: src/games/core/registry.ts
+msgid "Hop across traffic and logs to reach home."
+msgstr "Salta entre el tráfico y los troncos para llegar a casa."
+
+#: src/pages/GamePage.tsx
+msgid "How to play"
+msgstr "Cómo jugar"
+
+#: src/components/LocaleSelector.tsx
+msgid "Language"
+msgstr "Idioma"
+
+#: src/games/core/registry.ts
+msgid "Laser"
+msgstr "Láser"
+
+#: src/pages/GamePage.tsx
+msgid "Level"
+msgstr "Nivel"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Level complete!"
+msgstr "¡Nivel completado!"
+
+#: src/games/core/registry.ts
+msgid "Levels completed"
+msgstr "Niveles completados"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Life lost"
+msgstr "Vida perdida"
+
+#: src/pages/GamePage.tsx
+msgid "Lives"
+msgstr "Vidas"
+
+#: src/components/AsyncView.tsx
+#: src/games/shared/GameOverlay.tsx
+msgid "Loading…"
+msgstr "Cargando…"
+
+#: src/games/core/registry.ts
+msgid "Move and shoot to stop the invasion."
+msgstr "Muévete y dispara para detener la invasión."
+
+#: src/games/core/registry.ts
+msgid "Move the paddle with the arrow keys, A/D, the mouse or by dragging on a touch screen. Launch the ball with Space, a click or a tap. Catch blue capsules for power-ups and avoid the red ones!"
+msgstr "Mueve la paleta con las flechas, A/D, el mouse o arrastrando en una pantalla táctil. Lanza la pelota con la barra espaciadora, un clic o un toque. ¡Atrapa las cápsulas azules para obtener potenciadores y evita las rojas!"
+
+#: src/games/core/registry.ts
+msgid "Move your paddle to return the ball."
+msgstr "Mueve tu paleta para devolver la pelota."
+
+#: src/games/core/registry.ts
+msgid "Multiball"
+msgstr "Multipelota"
+
+#: src/i18n/errors.ts
+msgid "Names can have up to 20 characters."
+msgstr "Los nombres pueden tener hasta 20 caracteres."
+
+#: src/i18n/errors.ts
+msgid "Names can't contain < or >."
+msgstr "Los nombres no pueden contener < ni >."
+
+#: src/components/ScoreSubmission.tsx
+msgid "New high score! You're number {rank}."
+msgstr "¡Nueva puntuación alta! Eres el número {rank}."
+
+#: src/components/Leaderboard.tsx
+msgid "No scores yet. Be the first!"
+msgstr "Aún no hay puntuaciones. ¡Sé el primero!"
+
+#: src/games/core/registry.ts
+msgid "Pac-Man"
+msgstr "Pac-Man"
+
+#: src/pages/NotFoundPage.tsx
+msgid "Page not found"
+msgstr "Página no encontrada"
+
+#: src/pages/GamePage.tsx
+msgid "Pause"
+msgstr "Pausar"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Paused"
+msgstr "Pausa"
+
+#: src/components/GameCard.tsx
+msgid "Play"
+msgstr "Jugar"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Play Again"
+msgstr "Jugar de nuevo"
+
+#: src/i18n/errors.ts
+msgid "Please check your name and try again."
+msgstr "Revisa tu nombre e inténtalo de nuevo."
+
+#: src/i18n/errors.ts
+msgid "Please enter a name."
+msgstr "Escribe un nombre."
+
+#: src/games/core/registry.ts
+msgid "Pong"
+msgstr "Pong"
+
+#: src/games/core/registry.ts
+msgid "Power-ups collected"
+msgstr "Potenciadores recogidos"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Press “Start New Game” to begin"
+msgstr "Presiona “Iniciar nuevo juego” para comenzar"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Press Space or tap to launch"
+msgstr "Presiona Espacio o toca para lanzar"
+
+#: src/games/shared/GameOverlay.tsx
+#: src/pages/GamePage.tsx
+msgid "Resume"
+msgstr "Reanudar"
+
+#: src/games/core/registry.ts
+msgid "Rotate and move the falling pieces to complete lines."
+msgstr "Gira y mueve las piezas que caen para completar líneas."
+
+#: src/pages/GamePage.tsx
+msgid "Score"
+msgstr "Puntuación"
+
+#: src/components/ScoreSubmission.tsx
+msgid "Score saved! You're number {rank} on the leaderboard."
+msgstr "¡Puntuación guardada! Eres el número {rank} en la clasificación."
+
+#: src/games/core/registry.ts
+msgid "Small paddle"
+msgstr "Paleta pequeña"
+
+#: src/games/core/registry.ts
+msgid "Smash every brick with your paddle and ball. Don't let the ball fall!"
+msgstr "Rompe todos los ladrillos con tu paleta y la pelota. ¡No dejes que la pelota caiga!"
+
+#: src/i18n/errors.ts
+msgid "Something went wrong on our side. Please try again."
+msgstr "Algo salió mal de nuestro lado. Inténtalo de nuevo."
+
+#: src/i18n/errors.ts
+msgid "Something went wrong. Please try again."
+msgstr "Algo salió mal. Inténtalo de nuevo."
+
+#: src/pages/GamePage.tsx
+msgid "Sound: Off"
+msgstr "Sonido: apagado"
+
+#: src/pages/GamePage.tsx
+msgid "Sound: On"
+msgstr "Sonido: encendido"
+
+#: src/games/core/registry.ts
+msgid "Space Invaders"
+msgstr "Space Invaders"
+
+#: src/games/core/registry.ts
+msgid "Stack falling blocks and clear lines."
+msgstr "Apila bloques que caen y elimina líneas."
+
+#: src/pages/GamePage.tsx
+msgid "Start New Game"
+msgstr "Iniciar nuevo juego"
+
+#: src/games/core/registry.ts
+msgid "Steer through the maze and avoid the ghosts."
+msgstr "Recorre el laberinto y evita a los fantasmas."
+
+#: src/components/ScoreSubmission.tsx
+msgid "Submit score"
+msgstr "Enviar puntuación"
+
+#: src/games/core/registry.ts
+msgid "Tetris"
+msgstr "Tetris"
+
+#: src/i18n/errors.ts
+msgid "That request was not valid."
+msgstr "Esa solicitud no era válida."
+
+#: src/games/shared/GameOverlay.tsx
+msgid "The game could not be loaded. Please reload the page."
+msgstr "No se pudo cargar el juego. Recarga la página."
+
+#: src/games/core/registry.ts
+msgid "The original arcade duel."
+msgstr "El duelo arcade original."
+
+#: src/i18n/errors.ts
+msgid "This game isn't available yet."
+msgstr "Este juego aún no está disponible."
+
+#: src/i18n/errors.ts
+msgid "This game was already recorded."
+msgstr "Esta partida ya fue registrada."
+
+#: src/i18n/errors.ts
+msgid "This game wasn't recorded, so its score can't go on the leaderboard."
+msgstr "Esta partida no se registró, así que su puntuación no puede entrar a la clasificación."
+
+#: src/i18n/errors.ts
+msgid "This score can't be submitted yet."
+msgstr "Esta puntuación todavía no se puede enviar."
+
+#: src/i18n/errors.ts
+msgid "This score can't be submitted."
+msgstr "Esta puntuación no se puede enviar."
+
+#: src/i18n/errors.ts
+msgid "This score was already submitted."
+msgstr "Esta puntuación ya fue enviada."
+
+#: src/games/core/registry.ts
+msgid "Time (seconds)"
+msgstr "Tiempo (segundos)"
+
+#: src/i18n/errors.ts
+msgid "Too many requests. Please wait a moment and try again."
+msgstr "Demasiadas solicitudes. Espera un momento e inténtalo de nuevo."
+
+#: src/components/Leaderboard.tsx
+msgid "Top 5"
+msgstr "Top 5"
+
+#: src/components/AsyncView.tsx
+#: src/components/ScoreSubmission.tsx
+msgid "Try again"
+msgstr "Intentar de nuevo"
+
+#: src/i18n/errors.ts
+msgid "We couldn't find that."
+msgstr "No pudimos encontrar eso."
+
+#: src/games/shared/GameOverlay.tsx
+msgid "You win!"
+msgstr "¡Ganaste!"
+
+#: src/components/ScoreSubmission.tsx
+msgid "Your name"
+msgstr "Tu nombre"
+
+#: src/i18n/errors.ts
+msgid "Your score couldn't be verified, so it can't be added to the leaderboard."
+msgstr "No se pudo verificar tu puntuación, así que no se puede agregar a la clasificación."
+
+#: src/components/ScoreSubmission.tsx
+msgid "Your score didn't make the top 5. Keep trying!"
+msgstr "Tu puntuación no entró al top 5. ¡Sigue intentándolo!"
+
+#: src/i18n/errors.ts
+msgid "Your score no longer makes the top 5."
+msgstr "Tu puntuación ya no entra al top 5."
+
+#: src/i18n/errors.ts
+msgid "Your session expired. Please try again."
+msgstr "Tu sesión expiró. Inténtalo de nuevo."
