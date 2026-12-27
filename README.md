@@ -20,9 +20,43 @@ synthesized sound. Five more games (Tetris, Pong, Frogger, Space Invaders, Pac-M
 - Score integrity: server-side runs and validation, rate limiting, one-time submission (see [`docs/anticheat.md`](docs/anticheat.md)).
 
 ## Development environment setup
+
+### Option A: everything in Docker (recommended)
+You only need **Git** and **Docker** (Docker Desktop on macOS/Windows, Docker Engine + Compose on Linux).
+Ruby, Node and PostgreSQL run inside containers, with the versions pinned in `backend/Dockerfile.dev` and `frontend/Dockerfile.dev`.
+
+```sh
+git clone git@github.com:baquex/LaMaquinita.git
+cd LaMaquinita
+docker compose up --build        # first run takes a few minutes
+```
+Open http://localhost:5173. This starts PostgreSQL, the Rails API (http://localhost:3000, database created, migrated and seeded
+automatically) and the Vite dev server. Your source folders are mounted into the containers, so code changes reload as you save.
+
+```sh
+docker compose up -d             # run in the background (then: docker compose logs -f backend)
+docker compose down              # stop (data is kept in the pgdata volume)
+docker compose down -v           # stop AND delete the database and installed gems/packages
+
+# Tests (backend uses the separate lamaquinita_test database, never your dev data)
+docker compose run --rm -e RAILS_ENV=test backend sh -c "bin/rails db:prepare && bundle exec rspec"
+docker compose run --rm --no-deps frontend sh -c "npm test && npm run typecheck"
+
+# Other commands
+docker compose exec backend bin/rails console
+docker compose exec backend bin/rails db:seed
+docker compose up -d db          # only PostgreSQL, if you run Rails and Vite natively (Option B)
+```
+After changing `Gemfile` or `package.json`, run `docker compose up --build`.
+This is a development stack (Rails development mode and the Vite dev server), not a production setup.
+
+Troubleshooting: if port 3000, 5173 or 5432 is already in use, stop the other program (for example a native `rails server`
+or PostgreSQL) or change the port mapping in `docker-compose.yml`.
+
+### Option B: install the tools natively
 Starting from a brand new machine (macOS shown; Linux is the same with your package manager).
 
-### 1. Install the tools
+#### 1. Install the tools
 | Tool | Version | Why | macOS install |
 |---|---|---|---|
 | Git | any | clone the repo | `xcode-select --install` or `brew install git` |
@@ -31,7 +65,7 @@ Starting from a brand new machine (macOS shown; Linux is the same with your pack
 | PostgreSQL 16 | 16 | database | **Docker Desktop** (easiest) *or* `brew install postgresql@16` |
 | libpq | any | needed to compile the `pg` gem | `brew install libpq` (not needed if you installed `postgresql@16`) |
 
-Docker is optional: the repo's `docker-compose.yml` just runs PostgreSQL 16. If you use your own PostgreSQL,
+Docker is optional here: `docker compose up -d db` just runs PostgreSQL 16. If you use your own PostgreSQL,
 create a user `lamaquinita` with password `lamaquinita` (superuser or `CREATEDB`), or set the `DATABASE_*` variables from
 [`.env.example`](.env.example).
 
@@ -40,14 +74,14 @@ Check everything is in place:
 git --version && ruby -v && node -v && npm -v && docker --version   # docker only if you use it
 ```
 
-### 2. Get the code and start the database
+#### 2. Get the code and start the database
 ```sh
 git clone git@github.com:baquex/LaMaquinita.git
 cd LaMaquinita
 docker compose up -d db          # PostgreSQL on :5432 (skip if you use a local PostgreSQL)
 ```
 
-### 3. Backend (terminal 1)
+#### 3. Backend (terminal 1)
 ```sh
 cd backend
 bundle install
@@ -55,7 +89,7 @@ bin/rails db:create db:migrate db:seed   # seed: Breakout available, 5 games "Co
 bin/rails server                         # http://localhost:3000
 ```
 
-### 4. Frontend (terminal 2)
+#### 4. Frontend (terminal 2)
 ```sh
 cd frontend
 npm install
@@ -63,13 +97,13 @@ npm run dev                              # http://localhost:5173 (proxies /api t
 ```
 Open http://localhost:5173. The leaderboard starts empty on a new database.
 
-### 5. Verify
+#### 5. Verify
 ```sh
 cd backend && bundle exec rspec
 cd frontend && npm test && npm run typecheck
 ```
 
-### Troubleshooting
+#### Troubleshooting
 - `Bundler::GemNotFound` / wrong Ruby: make sure `ruby -v` prints 4.0.5 inside `backend/`.
 - `pg` gem fails to build: install libpq and retry (on macOS, `bundle config build.pg --with-pg-config=$(brew --prefix libpq)/bin/pg_config`).
 - `connection refused` on port 5432: the database isn't running (start Docker Desktop, then `docker compose up -d db`), or another PostgreSQL is already using the port. Set `POSTGRES_PORT` and `DATABASE_PORT` to use another one.
