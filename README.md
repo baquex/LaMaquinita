@@ -140,12 +140,14 @@ For someone who just wants to play, with nothing but Docker Desktop installed:
 
 | OS | Start | What it does |
 |---|---|---|
-| Windows | double-click **`Play La Maquinita.bat`** | starts Docker Desktop if needed, builds and starts the stack, opens the browser |
-| macOS / Linux | `scripts/play.sh` | same |
+| Windows | double-click **`Play La Maquinita.bat`** | starts Docker Desktop if needed, builds and starts the stack, opens the game full screen in its own window (Edge or Chrome) |
+| macOS / Linux | `scripts/play.sh` | same, in a tab of your browser |
 
 - **Closing the browser tab (or the browser) stops the app.** The page sends a heartbeat every 5 seconds (and a "bye" when it
   closes); the launcher watches it and runs `docker compose down` about 8 seconds after the last tab closes (up to 90 seconds if
   the browser is killed). Reloading the page doesn't stop it.
+- On Windows, **F11** leaves or enters full screen and **Alt+F4** closes the game. The window uses its own browser profile
+  (`%LOCALAPPDATA%\LaMaquinita\browser`), so it keeps its own language and sound settings.
 - **The leaderboard persists** in the `pgdata` volume across stops and restarts. The scripts never delete it.
 - The first run downloads and builds everything (several minutes). Later runs start in seconds.
 - If you close the launcher window while the app is running, double-click **`Stop La Maquinita.bat`** (or run the `down` command above).

@@ -20,6 +20,22 @@ function Docker-Ready {
   return ($LASTEXITCODE -eq 0)
 }
 
+# A full-screen window without tabs or address bar. It has its own small browser profile: with the everyday one,
+# a browser that is already open would ignore the full-screen option.
+function Open-Game {
+  $browsers = @(
+    "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe",
+    "$env:ProgramFiles\Microsoft\Edge\Application\msedge.exe",
+    "$env:ProgramFiles\Google\Chrome\Application\chrome.exe",
+    "${env:ProgramFiles(x86)}\Google\Chrome\Application\chrome.exe",
+    "$env:LOCALAPPDATA\Google\Chrome\Application\chrome.exe"
+  )
+  $browser = $browsers | Where-Object { Test-Path $_ } | Select-Object -First 1
+  if (-not $browser) { Start-Process $url; return }
+  $browserData = Join-Path $env:LOCALAPPDATA "LaMaquinita\browser"
+  Start-Process $browser -ArgumentList "--app=$url", "--start-fullscreen", "--no-first-run", "--no-default-browser-check", "--user-data-dir=`"$browserData`""
+}
+
 if (-not (Get-Command docker -ErrorAction SilentlyContinue)) {
   Fail "Docker is not installed. Install Docker Desktop first: https://www.docker.com/products/docker-desktop/"
 }
@@ -49,8 +65,8 @@ while ($true) {
 }
 
 Write-Host "Ready: $url" -ForegroundColor Green
-Start-Process $url
-Write-Host "Close the browser tab to stop the app. Your leaderboard is saved."
+Open-Game
+Write-Host "Press F11 to leave or enter full screen. Close the game window (Alt+F4) to stop the app. Your leaderboard is saved."
 
 while ($true) {
   Start-Sleep -Seconds 3
@@ -60,7 +76,7 @@ while ($true) {
   } catch {}
 }
 
-Write-Host "Browser closed. Stopping the app..."
+Write-Host "Game closed. Stopping the app..."
 docker compose -f compose.prod.yml down
 Write-Host "Stopped. Double-click 'Play La Maquinita' again to play."
 Start-Sleep -Seconds 3
