@@ -23,5 +23,9 @@ Authenticated endpoints expect `Authorization: Bearer <token>` from `POST /api/s
 | `POST /api/games/:slug/runs/:id/finish` | Bearer | Body `{ score, stats }` (integers). 200 `{ qualifies, rank }`; 422 `invalid_score` with `details.reasons[]`; 409 `run_already_finished`; 404 if the run isn't yours / this game's |
 | `POST /api/games/:slug/scores` | Bearer | Body `{ run_id, player_name, score }`. 201 `{ score, leaderboard }`. 409 `already_submitted` / `run_not_finished`; 422 `score_mismatch`, `not_qualified`, `validation_failed` (`details.player_name[]`: `blank`, `too_long`, `invalid_characters`); 429 |
 
-`stats` for Breakout: `level`, `levelsCompleted`, `bricksDestroyed`, `timeSeconds`. Validation rules and their
+`stats` for Breakout: `level`, `levelsCompleted`, `bricksDestroyed`, `timeSeconds`; for Tetris: `level`, `lines`, `tetrises`
+(four lines at once), `pieces`, `timeSeconds`; for Pong: `pointsWon`, `pointsLost`, `returns`, `longestRally`, `timeSeconds`;
+for Ajolote: `level`, `levelsCompleted`, `flowers`, `hops`, `dives`, `timeSeconds`;
+for Piñatazo: `level`, `levelsCompleted`, `broken`, `candies`, `bestStreak`, `timeSeconds`;
+for Xolo: `level`, `levelsCompleted`, `crumbs`, `chiles`, `catsCaught`, `treats`, `timeSeconds`.
 limits are described in `docs/anticheat.md`. A score of 0 never qualifies; a tie with 5th place does not displace it.

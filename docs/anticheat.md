@@ -17,6 +17,22 @@ tampering and abuse, not to be tamper-proof.
    - bricks destroyed within what the reached levels contain, and at least the completed levels' bricks;
    - reported play time not longer than server-observed elapsed time, minimum play time, max bricks per second;
    - an absolute score ceiling.
+
+   Tetris checks that the level matches the lines, that the pieces could have filled those lines and fit on the
+   board, that the score is within what those lines and drops could be worth, and the pace of play.
+
+   Pong's score follows entirely from its stats, so the server recomputes it and requires an exact match. It also
+   checks that the match result is possible and that the points and returns fit in the time played.
+
+   Ajolote checks the score against the flowers delivered (each worth 100 to 150, plus the level bonuses), and that
+   there were enough hops and time to fetch them.
+
+   Piñatazo checks the piñatas broken against the size of the waves played, the candy against the piñatas, the score
+   against both, and the pace of play.
+
+   Xolo checks the food eaten against the levels played and the time needed to walk to it, the cats caught against the
+   chiles, and the score against all of them.
+
    Limits live in `Game#config` (JSON) with code defaults, so tuning needs no deploy of game code.
 4. **Submit** (`POST /scores`): requires a *finished* run owned by the session; the submitted `score` must equal
    the validated one (the client's number is never trusted on its own); the run can be submitted **once**

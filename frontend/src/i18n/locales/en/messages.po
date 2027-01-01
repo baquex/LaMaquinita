@@ -11,6 +11,10 @@ msgstr ""
 msgid "← Back to games"
 msgstr "← Back to games"
 
+#: src/games/core/registry.ts
+msgid "Ajolote"
+msgstr "Ajolote"
+
 #: src/components/GameCard.tsx
 msgid "Available"
 msgstr "Available"
@@ -21,12 +25,24 @@ msgid "Back to games"
 msgstr "Back to games"
 
 #: src/games/core/registry.ts
+msgid "Beat the computer: the first to 11 points wins. Move your paddle with the arrow keys, W/S (A/D on an upright screen), the mouse or your finger. Serve with Space, a click or a tap. Hit the ball with the edge of the paddle to send it off at a steeper angle. Your score adds 10 per return, 100 per point and, if you win, 100 for each point of advantage."
+msgstr "Beat the computer: the first to 11 points wins. Move your paddle with the arrow keys, W/S (A/D on an upright screen), the mouse or your finger. Serve with Space, a click or a tap. Hit the ball with the edge of the paddle to send it off at a steeper angle. Your score adds 10 per return, 100 per point and, if you win, 100 for each point of advantage."
+
+#: src/games/core/registry.ts
+msgid "Best candy streak"
+msgstr "Best candy streak"
+
+#: src/games/core/registry.ts
 msgid "Best combo"
 msgstr "Best combo"
 
 #: src/games/core/registry.ts
 msgid "Big paddle"
 msgstr "Big paddle"
+
+#: src/games/core/registry.ts
+msgid "Break the piñatas before they land on your roof, and catch the candy."
+msgstr "Break the piñatas before they land on your roof, and catch the candy."
 
 #: src/games/core/registry.ts
 msgid "Breakout"
@@ -40,9 +56,25 @@ msgstr "Bricks destroyed"
 msgid "Can't reach the server. Check your connection and try again."
 msgstr "Can't reach the server. Check your connection and try again."
 
+#: src/games/core/registry.ts
+msgid "Candies caught"
+msgstr "Candies caught"
+
+#: src/games/core/registry.ts
+msgid "Carry marigolds home across busy streets and canals."
+msgstr "Carry marigolds home across busy streets and canals."
+
+#: src/games/core/registry.ts
+msgid "Cats caught"
+msgstr "Cats caught"
+
 #: src/components/ScoreSubmission.tsx
 msgid "Checking your score…"
 msgstr "Checking your score…"
+
+#: src/games/core/registry.ts
+msgid "Chiles eaten"
+msgstr "Chiles eaten"
 
 #: src/pages/HomePage.tsx
 msgid "Choose your game"
@@ -54,16 +86,20 @@ msgid "Coming Soon"
 msgstr "Coming Soon"
 
 #: src/games/core/registry.ts
-msgid "Cross the road and the river."
-msgstr "Cross the road and the river."
+msgid "Computer's points"
+msgstr "Computer's points"
 
 #: src/games/core/registry.ts
-msgid "Defend Earth from the alien armada."
-msgstr "Defend Earth from the alien armada."
+msgid "Crumbs eaten"
+msgstr "Crumbs eaten"
 
 #: src/games/core/registry.ts
-msgid "Eat the dots, avoid the ghosts."
-msgstr "Eat the dots, avoid the ghosts."
+msgid "Dives"
+msgstr "Dives"
+
+#: src/games/core/registry.ts
+msgid "Eat every crumb in the night market while four cats hunt you. Bite a chile and hunt them!"
+msgstr "Eat every crumb in the night market while four cats hunt you. Bite a chile and hunt them!"
 
 #: src/components/ScoreSubmission.tsx
 msgid "Enter your name"
@@ -77,13 +113,25 @@ msgstr "Exit fullscreen"
 msgid "Fast ball"
 msgstr "Fast ball"
 
+#: src/games/core/registry.ts
+msgid "Fill whole rows to clear them; four at once scores the most. Move with the left and right arrows, turn with the up arrow or Z, drop faster with the down arrow, drop instantly with Space and hold a piece with C. On a touch screen: drag to move, tap to turn, flick down to drop and tap the hold box (the one with two arrows) to hold."
+msgstr "Fill whole rows to clear them; four at once scores the most. Move with the left and right arrows, turn with the up arrow or Z, drop faster with the down arrow, drop instantly with Space and hold a piece with C. On a touch screen: drag to move, tap to turn, flick down to drop and tap the hold box (the one with two arrows) to hold."
+
 #: src/games/shared/GameOverlay.tsx
 msgid "Final score"
 msgstr "Final score"
 
 #: src/games/core/registry.ts
-msgid "Frogger"
-msgstr "Frogger"
+msgid "Flowers delivered"
+msgstr "Flowers delivered"
+
+#: src/games/core/registry.ts
+msgid "Four lines at once"
+msgstr "Four lines at once"
+
+#: src/games/core/registry.ts
+msgid "Fruit eaten"
+msgstr "Fruit eaten"
 
 #: src/pages/GamePage.tsx
 msgid "Fullscreen"
@@ -102,8 +150,8 @@ msgid "Games"
 msgstr "Games"
 
 #: src/games/core/registry.ts
-msgid "Hop across traffic and logs to reach home."
-msgstr "Hop across traffic and logs to reach home."
+msgid "Hop up to the market, pick a marigold and bring it back to your altar. Three flowers finish the level. You dry out on land and recover in the canals, where the current pushes you. Hop with the arrow keys or W, A, S, D, and dive under the boats with Space. On a touch screen: swipe to hop and tap to dive. The wetter you arrive, the more points you get."
+msgstr "Hop up to the market, pick a marigold and bring it back to your altar. Three flowers finish the level. You dry out on land and recover in the canals, where the current pushes you. Hop with the arrow keys or W, A, S, D, and dive under the boats with Space. On a touch screen: swipe to hop and tap to dive. The wetter you arrive, the more points you get."
 
 #: src/pages/GamePage.tsx
 msgid "How to play"
@@ -133,6 +181,10 @@ msgstr "Levels completed"
 msgid "Life lost"
 msgstr "Life lost"
 
+#: src/games/core/registry.ts
+msgid "Lines cleared"
+msgstr "Lines cleared"
+
 #: src/pages/GamePage.tsx
 msgid "Lives"
 msgstr "Lives"
@@ -143,16 +195,12 @@ msgid "Loading…"
 msgstr "Loading…"
 
 #: src/games/core/registry.ts
-msgid "Move and shoot to stop the invasion."
-msgstr "Move and shoot to stop the invasion."
+msgid "Longest rally"
+msgstr "Longest rally"
 
 #: src/games/core/registry.ts
 msgid "Move the paddle with the arrow keys, A/D, the mouse or by dragging on a touch screen. Launch the ball with Space, a click or a tap. Catch blue capsules for power-ups and avoid the red ones!"
 msgstr "Move the paddle with the arrow keys, A/D, the mouse or by dragging on a touch screen. Launch the ball with Space, a click or a tap. Catch blue capsules for power-ups and avoid the red ones!"
-
-#: src/games/core/registry.ts
-msgid "Move your paddle to return the ball."
-msgstr "Move your paddle to return the ball."
 
 #: src/games/core/registry.ts
 msgid "Multiball"
@@ -174,10 +222,6 @@ msgstr "New high score! You're number {rank}."
 msgid "No scores yet. Be the first!"
 msgstr "No scores yet. Be the first!"
 
-#: src/games/core/registry.ts
-msgid "Pac-Man"
-msgstr "Pac-Man"
-
 #: src/pages/NotFoundPage.tsx
 msgid "Page not found"
 msgstr "Page not found"
@@ -189,6 +233,22 @@ msgstr "Pause"
 #: src/games/shared/GameOverlay.tsx
 msgid "Paused"
 msgstr "Paused"
+
+#: src/games/core/registry.ts
+msgid "Pieces placed"
+msgstr "Pieces placed"
+
+#: src/games/core/registry.ts
+msgid "Piñatas broken"
+msgstr "Piñatas broken"
+
+#: src/games/core/registry.ts
+msgid "Piñatas come down on ropes: break them with your slingshot before one touches the roof. Catch the candy without dropping any to light the lanterns; each one multiplies what candy is worth, up to five times. Dodge or shoot the firecrackers the little devils drop. Move with the left and right arrows, A/D or the mouse, and hold Space or the mouse button to shoot. On a touch screen: drag to move and shoot."
+msgstr "Piñatas come down on ropes: break them with your slingshot before one touches the roof. Catch the candy without dropping any to light the lanterns; each one multiplies what candy is worth, up to five times. Dodge or shoot the firecrackers the little devils drop. Move with the left and right arrows, A/D or the mouse, and hold Space or the mouse button to shoot. On a touch screen: drag to move and shoot."
+
+#: src/games/core/registry.ts
+msgid "Piñatazo"
+msgstr "Piñatazo"
 
 #: src/components/GameCard.tsx
 msgid "Play"
@@ -228,8 +288,8 @@ msgid "Resume"
 msgstr "Resume"
 
 #: src/games/core/registry.ts
-msgid "Rotate and move the falling pieces to complete lines."
-msgstr "Rotate and move the falling pieces to complete lines."
+msgid "Returns"
+msgstr "Returns"
 
 #: src/pages/GamePage.tsx
 msgid "Score"
@@ -264,20 +324,12 @@ msgid "Sound: On"
 msgstr "Sound: On"
 
 #: src/games/core/registry.ts
-msgid "Space Invaders"
-msgstr "Space Invaders"
-
-#: src/games/core/registry.ts
 msgid "Stack falling blocks and clear lines."
 msgstr "Stack falling blocks and clear lines."
 
 #: src/pages/GamePage.tsx
 msgid "Start New Game"
 msgstr "Start New Game"
-
-#: src/games/core/registry.ts
-msgid "Steer through the maze and avoid the ghosts."
-msgstr "Steer through the maze and avoid the ghosts."
 
 #: src/components/ScoreSubmission.tsx
 msgid "Submit score"
@@ -332,6 +384,7 @@ msgid "Too many requests. Please wait a moment and try again."
 msgstr "Too many requests. Please wait a moment and try again."
 
 #: src/components/Leaderboard.tsx
+#: src/components/ScoreSubmission.tsx
 msgid "Top 5"
 msgstr "Top 5"
 
@@ -344,6 +397,14 @@ msgstr "Try again"
 msgid "We couldn't find that."
 msgstr "We couldn't find that."
 
+#: src/games/core/registry.ts
+msgid "Xolo"
+msgstr "Xolo"
+
+#: src/games/core/registry.ts
+msgid "You are a hungry street dog. Eat all the crumbs to finish the level without letting the cats catch you. The black cat runs straight at you, the cream one aims ahead of you, the ginger one cuts you off at the next corner, and the white one wanders. Each corner has a chile: bite it and for a few seconds the cats are scared and you can catch them for 200, 400, 800 and 1,600 points. Fruit appears twice per level, and you get an extra life at 10,000 points. The alley that leaves the market comes back in on the opposite side. Move with the arrow keys or WASD. On a touch screen: swipe to turn."
+msgstr "You are a hungry street dog. Eat all the crumbs to finish the level without letting the cats catch you. The black cat runs straight at you, the cream one aims ahead of you, the ginger one cuts you off at the next corner, and the white one wanders. Each corner has a chile: bite it and for a few seconds the cats are scared and you can catch them for 200, 400, 800 and 1,600 points. Fruit appears twice per level, and you get an extra life at 10,000 points. The alley that leaves the market comes back in on the opposite side. Move with the arrow keys or WASD. On a touch screen: swipe to turn."
+
 #: src/games/shared/GameOverlay.tsx
 msgid "You win!"
 msgstr "You win!"
@@ -351,6 +412,10 @@ msgstr "You win!"
 #: src/components/ScoreSubmission.tsx
 msgid "Your name"
 msgstr "Your name"
+
+#: src/games/core/registry.ts
+msgid "Your points"
+msgstr "Your points"
 
 #: src/i18n/errors.ts
 msgid "Your score couldn't be verified, so it can't be added to the leaderboard."

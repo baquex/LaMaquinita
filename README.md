@@ -3,8 +3,11 @@
 A browser-based retro arcade platform with a neon look. Play in the browser with no account, and compete on a
 per-game top-5 leaderboard. Available in English and Spanish (Mexico).
 
-Today the platform ships one game, **Breakout**, with 10 levels, power-ups, armoured and explosive bricks, and
-synthesized sound. Five more games (Tetris, Pong, Frogger, Space Invaders, Pac-Man) appear as "Coming Soon".
+Today the platform ships six games, all with synthesized sound: **Breakout**, with 10 levels, power-ups, armoured and
+explosive bricks; **Tetris**, endless, with hold, a 3-piece preview and 15 speed levels; **Pong**, a match to 11 points
+against the computer; and three original games: **Ajolote**, about an axolotl carrying marigolds home across streets and canals,
+**Piñatazo**, where a masked cat with a slingshot defends a rooftop from piñatas; and **Xolo**, where a street dog
+eats his way through a night market hunted by four cats.
 
 | Part | Stack | Docs |
 |---|---|---|
@@ -16,6 +19,11 @@ synthesized sound. Five more games (Tetris, Pong, Frogger, Space Invaders, Pac-M
 - Anonymous play: a random session token is created on first visit (no login).
 - Top-5 leaderboard per game. After a qualifying game you enter a name and see the updated top 5, then play again or go back to the game list.
 - Breakout: lives, 10 levels, 7 brick types, power-ups (45% good / 55% bad drops), pause/resume, keyboard, mouse and touch controls, fullscreen.
+- Tetris: wall kicks, landing preview, hold, soft and hard drop; keyboard, mouse and touch (drag, tap, flick) controls.
+- Pong: the computer tries harder as you get closer to winning, and the court stands upright on phones.
+- Ajolote: endless levels over 6 street and canal layouts, currents, diving under boats and a moisture meter.
+- Piñatazo: endless waves of four kinds of piñata, candy to catch and a multiplier for not dropping any.
+- Xolo: four cats with different tempers, chiles that turn the chase around, bonus fruit and an extra life at 10,000.
 - Responsive: landscape field on wide screens, portrait on phones.
 - Score integrity: server-side runs and validation, rate limiting, one-time submission (see [`docs/anticheat.md`](docs/anticheat.md)).
 
@@ -39,7 +47,7 @@ docker compose down              # stop (data is kept in the pgdata volume)
 docker compose down -v           # stop AND delete the database and installed gems/packages
 
 # Tests (backend uses the separate lamaquinita_test database, never your dev data)
-docker compose run --rm -e RAILS_ENV=test backend sh -c "bin/rails db:prepare && bundle exec rspec"
+docker compose run --rm -e RAILS_ENV=test backend sh -c "bin/rails db:create db:schema:load && bundle exec rspec"
 docker compose run --rm --no-deps frontend sh -c "npm test && npm run typecheck"
 
 # Other commands
@@ -85,7 +93,7 @@ docker compose up -d db          # PostgreSQL on :5432 (skip if you use a local 
 ```sh
 cd backend
 bundle install
-bin/rails db:create db:migrate db:seed   # seed: Breakout available, 5 games "Coming Soon"
+bin/rails db:create db:migrate db:seed   # seed: 6 games
 bin/rails server                         # http://localhost:3000
 ```
 
@@ -162,6 +170,12 @@ cd frontend && npm test && npm run typecheck
 The Breakout validator (`backend/app/services/scores/validators/breakout.rb`) mirrors facts from the client: bricks per
 level, max 7 points per brick and the number of levels. A frontend test pins the brick counts. If you change layouts,
 brick points or the level count, update the validator too.
+The Tetris validator (`validators/tetris.rb`) does the same for the points, lines per level and maximum level in
+`frontend/src/games/tetris/config.ts`, and the Pong validator (`validators/pong.rb`) for the points to win, scoring and
+ball speed in `frontend/src/games/pong/config.ts`, and the Ajolote validator (`validators/ajolote.rb`) for scoring, flowers
+per level, rows and hop time in `frontend/src/games/ajolote/config.ts`, and the Piñatazo validator (`validators/pinatazo.rb`)
+for lives, piñata types, points and wave sizes in `frontend/src/games/pinatazo/config.ts`, and the Xolo validator
+(`validators/xolo.rb`) for points, food per level and speed in `frontend/src/games/xolo/`.
 
 ## Roadmap
 More games, following the steps in [`frontend/README.md`](frontend/README.md#adding-a-game).

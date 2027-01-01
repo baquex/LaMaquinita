@@ -42,6 +42,8 @@ function GameView({ game: dto }: { game: GameDto }) {
   const [orientation] = useState<"portrait" | "landscape">(() =>
     typeof window !== "undefined" && window.innerWidth > window.innerHeight * 1.1 ? "landscape" : "portrait",
   );
+  const showLives = definition?.hasLives !== false;
+  const showLevel = definition?.hasLevels !== false;
   const aspect = definition?.aspectRatio?.[orientation] ?? 0.75;
   const { containerRef, game, status, snapshot, result, effects } = useArcadeGame(playable ? definition : undefined, orientation);
 
@@ -109,8 +111,8 @@ function GameView({ game: dto }: { game: GameDto }) {
         <div className="game-stage" ref={stageRef}>
           <dl className="stage-hud" aria-hidden="true">
             <div><dt><Trans>Score</Trans></dt><dd>{fmt.score(snapshot.score)}</dd></div>
-            <div><dt><Trans>Lives</Trans></dt><dd>{snapshot.lives ?? "–"}</dd></div>
-            <div><dt><Trans>Level</Trans></dt><dd>{snapshot.level ?? "–"}</dd></div>
+            {showLives && <div><dt><Trans>Lives</Trans></dt><dd>{snapshot.lives ?? "–"}</dd></div>}
+            {showLevel && <div><dt><Trans>Level</Trans></dt><dd>{snapshot.level ?? "–"}</dd></div>}
           </dl>
           <div className="game-canvas-frame" aria-label={t`Game area`} style={{ "--game-aspect": aspect } as CSSProperties}>
             <ActiveEffects effects={effects} definition={definition} />
@@ -133,14 +135,18 @@ function GameView({ game: dto }: { game: GameDto }) {
               <dt><Trans>Score</Trans></dt>
               <dd>{fmt.score(snapshot.score)}</dd>
             </div>
-            <div>
-              <dt><Trans>Lives</Trans></dt>
-              <dd>{snapshot.lives ?? "–"}</dd>
-            </div>
-            <div>
-              <dt><Trans>Level</Trans></dt>
-              <dd>{snapshot.level ?? "–"}</dd>
-            </div>
+            {showLives && (
+              <div>
+                <dt><Trans>Lives</Trans></dt>
+                <dd>{snapshot.lives ?? "–"}</dd>
+              </div>
+            )}
+            {showLevel && (
+              <div>
+                <dt><Trans>Level</Trans></dt>
+                <dd>{snapshot.level ?? "–"}</dd>
+              </div>
+            )}
           </dl>
           <button
             type="button"
