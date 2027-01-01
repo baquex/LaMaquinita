@@ -6,7 +6,8 @@ module Scores
       "breakout" => Validators::Breakout,
       "tetris" => Validators::Tetris,
       "pong" => Validators::Pong,
-      "ajolote" => Validators::Ajolote
+      "ajolote" => Validators::Ajolote,
+      "pinatazo" => Validators::Pinatazo
     }.freeze
 
     def self.call(game, run, score, stats, now: Time.current)
