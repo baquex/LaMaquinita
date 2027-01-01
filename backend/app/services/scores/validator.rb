@@ -4,7 +4,8 @@ module Scores
   module Validator
     REGISTRY = {
       "breakout" => Validators::Breakout,
-      "tetris" => Validators::Tetris
+      "tetris" => Validators::Tetris,
+      "pong" => Validators::Pong
     }.freeze
 
     def self.call(game, run, score, stats, now: Time.current)
