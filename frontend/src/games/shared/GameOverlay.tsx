@@ -18,11 +18,11 @@ interface Props {
   /** Drops the score and stats so `endSlot` (the saved top 5) has room. */
   hideSummary?: boolean;
   /** Starts a new game through the platform (so a server run is opened too). */
-  onPlayAgain: () => void;
+  onStart: () => void;
 }
 
 /** Translated state messages drawn over the canvas. The game itself never renders text. */
-export function GameOverlay({ status, snapshot, result, definition, game, endSlot, hideSummary, onPlayAgain }: Props) {
+export function GameOverlay({ status, snapshot, result, definition, game, endSlot, hideSummary, onStart }: Props) {
   const { i18n } = useLingui();
   const fmt = useFormat();
 
@@ -44,9 +44,10 @@ export function GameOverlay({ status, snapshot, result, definition, game, endSlo
   switch (snapshot.state) {
     case "idle":
       return (
-        <div className="overlay">
-          <p className="overlay-text"><Trans>Press “Start New Game” to begin</Trans></p>
-        </div>
+        // Covers the whole canvas, so the click that starts the game never reaches the game as a move.
+        <button type="button" className="overlay overlay-start" onClick={onStart}>
+          <span className="overlay-text"><Trans>Click or tap here to start</Trans></span>
+        </button>
       );
     case "ready":
       return (
@@ -104,7 +105,7 @@ export function GameOverlay({ status, snapshot, result, definition, game, endSlo
             )}
             {endSlot}
             <div className="end-actions">
-              <button type="button" className="btn btn-primary" onClick={onPlayAgain}>
+              <button type="button" className="btn btn-primary" onClick={onStart}>
                 <Trans>Play Again</Trans>
               </button>
               <Link className="btn" to="/"><Trans>Back to games</Trans></Link>

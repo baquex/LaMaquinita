@@ -123,7 +123,7 @@ function GameView({ game: dto }: { game: GameDto }) {
               result={result}
               definition={definition}
               game={game}
-              onPlayAgain={flow.startGame}
+              onStart={flow.startGame}
               hideSummary={flow.phase.kind === "submitted"}
               endSlot={<ScoreSubmission phase={flow.phase} onSubmit={flow.submit} onRetry={flow.retry} />}
             />

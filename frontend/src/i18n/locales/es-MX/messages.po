@@ -80,6 +80,10 @@ msgstr "Chiles comidos"
 msgid "Choose your game"
 msgstr "Elige tu juego"
 
+#: src/games/shared/GameOverlay.tsx
+msgid "Click or tap here to start"
+msgstr "Haz clic o toca aquí para empezar"
+
 #: src/components/GameCard.tsx
 #: src/pages/GamePage.tsx
 msgid "Coming Soon"
@@ -273,10 +277,6 @@ msgstr "Pong"
 #: src/games/core/registry.ts
 msgid "Power-ups collected"
 msgstr "Potenciadores recogidos"
-
-#: src/games/shared/GameOverlay.tsx
-msgid "Press “Start New Game” to begin"
-msgstr "Presiona “Iniciar nuevo juego” para comenzar"
 
 #: src/games/shared/GameOverlay.tsx
 msgid "Press Space or tap to launch"

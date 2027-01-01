@@ -91,6 +91,9 @@ h1, h2 { font-weight: normal; line-height: 1.4; margin: 0; }
 .game-canvas { position: absolute; inset: 0; touch-action: none; user-select: none; -webkit-user-select: none; }
 .game-canvas canvas { display: block; }
 .overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; padding: 12px; text-align: center; }
+.overlay-start { width: 100%; border: 0; background: none; font: inherit; color: inherit; pointer-events: auto; cursor: pointer; }
+.overlay-start:hover .overlay-text, .overlay-start:focus-visible .overlay-text { color: var(--gold); text-shadow: 0 0 10px var(--gold); }
+.overlay-start:focus-visible { outline: 2px solid var(--gold); outline-offset: -4px; }
 .overlay-bottom { align-items: flex-end; padding-bottom: 22%; }
 .overlay-solid { background: rgba(10,10,24,.88); pointer-events: auto; }
 .overlay-text { margin: 0; font-size: 12px; color: var(--cyan); text-shadow: 0 0 10px var(--cyan); background: rgba(10,10,24,.7); padding: 8px 10px; }
