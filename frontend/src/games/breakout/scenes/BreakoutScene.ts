@@ -68,7 +68,13 @@ export class BreakoutScene extends Phaser.Scene {
     // While the end screen is up the page has a text field; don't swallow its keys (e.g. Space).
     this.cleanup.push(
       this.engine.events.on("stateChanged", ({ to }) => {
-        kb.enabled = !(to === "gameOver" || to === "victory");
+        const active = to !== "gameOver" && to !== "victory";
+        kb.enabled = active;
+        if (active) kb.enableGlobalCapture();
+        else {
+          kb.resetKeys();
+          kb.disableGlobalCapture();
+        }
         if (to === "ready") this.particles = [];
       }),
     );

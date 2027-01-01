@@ -37,6 +37,11 @@ Under `/api`; full contracts in [`../docs/api.md`](../docs/api.md).
 - Ranking: score descending, then earliest, then id. A tie with 5th place doesn't qualify. A score of 0 never qualifies.
 - The submitted score must equal the one validated at `finish`, and each run can be submitted once.
 - The Breakout validator (`app/services/scores/validators/breakout.rb`) mirrors the client's brick counts, max points per brick and number of levels. Keep them in sync.
+- The Tetris validator (`validators/tetris.rb`) checks that the level, lines and pieces fit together and bounds the score by what they could be worth.
+- The Pong validator (`validators/pong.rb`) recomputes the exact score from the stats and limits how many returns fit in the time played.
+- The Ajolote validator (`validators/ajolote.rb`) bounds the score by the flowers delivered, and the flowers by the hops and time they need.
+- The Piñatazo validator (`validators/pinatazo.rb`) checks the piñatas broken against the waves played, and bounds the score by them and the candy caught.
+- The Xolo validator (`validators/xolo.rb`) checks the food eaten against the levels played and the time, and bounds the score by it, the cats caught and the fruit.
 - See [`../docs/anticheat.md`](../docs/anticheat.md) for what this does and doesn't protect against.
 
 ## Adding a game

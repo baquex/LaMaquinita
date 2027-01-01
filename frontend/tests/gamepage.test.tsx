@@ -37,11 +37,18 @@ const page = (strict = false) => {
 describe("Breakout game page", () => {
   it("initializes the game but never starts it automatically", async () => {
     page();
-    await screen.findByText("Press “Start New Game” to begin");
+    await screen.findByText("Click or tap here to start");
     const game = FakeGame.instances[0];
     expect(game.initialize).toHaveBeenCalled();
     expect(game.start).not.toHaveBeenCalled();
     expect(game.getSnapshot().state).toBe("idle");
+  });
+
+  it("clicking the game area starts it, once", async () => {
+    page();
+    await userEvent.click(await screen.findByRole("button", { name: "Click or tap here to start" }));
+    expect(FakeGame.instances[0].start).toHaveBeenCalledTimes(1);
+    expect(screen.queryByRole("button", { name: "Click or tap here to start" })).not.toBeInTheDocument();
   });
 
   it("Start New Game starts, HUD updates, and pause/resume work", async () => {
@@ -81,7 +88,7 @@ describe("Breakout game page", () => {
 
   it("destroys the game when leaving the page", async () => {
     const { unmount } = page();
-    await screen.findByText("Press “Start New Game” to begin");
+    await screen.findByText("Click or tap here to start");
     const g = FakeGame.instances[0];
     unmount();
     expect(g.destroy).toHaveBeenCalled();
@@ -89,7 +96,7 @@ describe("Breakout game page", () => {
 
   it("leaves no live instance behind after StrictMode's double mount", async () => {
     const { unmount } = page(true);
-    await screen.findByText("Press “Start New Game” to begin");
+    await screen.findByText("Click or tap here to start");
     await waitFor(() => expect(FakeGame.instances.length).toBeGreaterThan(0));
     const live = () => FakeGame.instances.filter((g) => g.destroy.mock.calls.length === 0);
     await waitFor(() => expect(live()).toHaveLength(1));
@@ -159,7 +166,7 @@ describe("Breakout game page", () => {
     try {
       set(1440, 800);
       const first = page();
-      await screen.findByText("Press “Start New Game” to begin");
+      await screen.findByText("Click or tap here to start");
       expect(FakeGame.instances[0].initialize).toHaveBeenCalledWith(expect.objectContaining({ orientation: "landscape" }));
       expect(screen.getByLabelText("Game area").style.getPropertyValue("--game-aspect")).toBe(String(800 / 600));
       first.unmount();
@@ -167,7 +174,7 @@ describe("Breakout game page", () => {
       FakeGame.instances = [];
       set(390, 844);
       page();
-      await screen.findByText("Press “Start New Game” to begin");
+      await screen.findByText("Click or tap here to start");
       expect(FakeGame.instances[0].initialize).toHaveBeenCalledWith(expect.objectContaining({ orientation: "portrait" }));
       expect(screen.getByLabelText("Game area").style.getPropertyValue("--game-aspect")).toBe(String(480 / 640));
     } finally {

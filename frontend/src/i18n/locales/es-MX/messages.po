@@ -11,6 +11,10 @@ msgstr ""
 msgid "← Back to games"
 msgstr "← Volver a los juegos"
 
+#: src/games/core/registry.ts
+msgid "Ajolote"
+msgstr "Ajolote"
+
 #: src/components/GameCard.tsx
 msgid "Available"
 msgstr "Disponible"
@@ -21,12 +25,24 @@ msgid "Back to games"
 msgstr "Volver a los juegos"
 
 #: src/games/core/registry.ts
+msgid "Beat the computer: the first to 11 points wins. Move your paddle with the arrow keys, W/S (A/D on an upright screen), the mouse or your finger. Serve with Space, a click or a tap. Hit the ball with the edge of the paddle to send it off at a steeper angle. Your score adds 10 per return, 100 per point and, if you win, 100 for each point of advantage."
+msgstr "Vence a la computadora: gana quien llegue primero a 11 puntos. Mueve tu paleta con las flechas, W/S (A/D en una pantalla vertical), el mouse o el dedo. Saca con la barra espaciadora, un clic o un toque. Golpea la pelota con el borde de la paleta para lanzarla con más ángulo. Tu puntuación suma 10 por devolución, 100 por punto y, si ganas, 100 por cada punto de ventaja."
+
+#: src/games/core/registry.ts
+msgid "Best candy streak"
+msgstr "Mejor racha de dulces"
+
+#: src/games/core/registry.ts
 msgid "Best combo"
 msgstr "Mejor combo"
 
 #: src/games/core/registry.ts
 msgid "Big paddle"
 msgstr "Paleta grande"
+
+#: src/games/core/registry.ts
+msgid "Break the piñatas before they land on your roof, and catch the candy."
+msgstr "Rompe las piñatas antes de que caigan en tu azotea y atrapa los dulces."
 
 #: src/games/core/registry.ts
 msgid "Breakout"
@@ -40,13 +56,33 @@ msgstr "Ladrillos destruidos"
 msgid "Can't reach the server. Check your connection and try again."
 msgstr "No se pudo conectar con el servidor. Revisa tu conexión e inténtalo de nuevo."
 
+#: src/games/core/registry.ts
+msgid "Candies caught"
+msgstr "Dulces atrapados"
+
+#: src/games/core/registry.ts
+msgid "Carry marigolds home across busy streets and canals."
+msgstr "Lleva flores de cempasúchil a casa cruzando calles y canales."
+
+#: src/games/core/registry.ts
+msgid "Cats caught"
+msgstr "Gatos atrapados"
+
 #: src/components/ScoreSubmission.tsx
 msgid "Checking your score…"
 msgstr "Verificando tu puntuación…"
 
+#: src/games/core/registry.ts
+msgid "Chiles eaten"
+msgstr "Chiles comidos"
+
 #: src/pages/HomePage.tsx
 msgid "Choose your game"
 msgstr "Elige tu juego"
+
+#: src/games/shared/GameOverlay.tsx
+msgid "Click or tap here to start"
+msgstr "Haz clic o toca aquí para empezar"
 
 #: src/components/GameCard.tsx
 #: src/pages/GamePage.tsx
@@ -54,16 +90,20 @@ msgid "Coming Soon"
 msgstr "Próximamente"
 
 #: src/games/core/registry.ts
-msgid "Cross the road and the river."
-msgstr "Cruza la calle y el río."
+msgid "Computer's points"
+msgstr "Puntos de la computadora"
 
 #: src/games/core/registry.ts
-msgid "Defend Earth from the alien armada."
-msgstr "Defiende la Tierra de la flota alienígena."
+msgid "Crumbs eaten"
+msgstr "Migajas comidas"
 
 #: src/games/core/registry.ts
-msgid "Eat the dots, avoid the ghosts."
-msgstr "Come los puntos y evita a los fantasmas."
+msgid "Dives"
+msgstr "Zambullidas"
+
+#: src/games/core/registry.ts
+msgid "Eat every crumb in the night market while four cats hunt you. Bite a chile and hunt them!"
+msgstr "Cómete todas las migajas del mercado nocturno mientras cuatro gatos te persiguen. ¡Muerde un chile y persíguelos tú!"
 
 #: src/components/ScoreSubmission.tsx
 msgid "Enter your name"
@@ -77,13 +117,25 @@ msgstr "Salir de pantalla completa"
 msgid "Fast ball"
 msgstr "Pelota rápida"
 
+#: src/games/core/registry.ts
+msgid "Fill whole rows to clear them; four at once scores the most. Move with the left and right arrows, turn with the up arrow or Z, drop faster with the down arrow, drop instantly with Space and hold a piece with C. On a touch screen: drag to move, tap to turn, flick down to drop and tap the hold box (the one with two arrows) to hold."
+msgstr "Completa filas enteras para eliminarlas; cuatro a la vez dan la mayor puntuación. Mueve con las flechas izquierda y derecha, gira con la flecha arriba o Z, baja más rápido con la flecha abajo, suelta la pieza de golpe con la barra espaciadora y guarda una pieza con C. En una pantalla táctil: arrastra para mover, toca para girar, desliza rápido hacia abajo para soltar y toca el recuadro de reserva (el de las dos flechas) para guardar."
+
 #: src/games/shared/GameOverlay.tsx
 msgid "Final score"
 msgstr "Puntuación final"
 
 #: src/games/core/registry.ts
-msgid "Frogger"
-msgstr "Frogger"
+msgid "Flowers delivered"
+msgstr "Flores entregadas"
+
+#: src/games/core/registry.ts
+msgid "Four lines at once"
+msgstr "Cuatro líneas a la vez"
+
+#: src/games/core/registry.ts
+msgid "Fruit eaten"
+msgstr "Frutas comidas"
 
 #: src/pages/GamePage.tsx
 msgid "Fullscreen"
@@ -102,8 +154,8 @@ msgid "Games"
 msgstr "Juegos"
 
 #: src/games/core/registry.ts
-msgid "Hop across traffic and logs to reach home."
-msgstr "Salta entre el tráfico y los troncos para llegar a casa."
+msgid "Hop up to the market, pick a marigold and bring it back to your altar. Three flowers finish the level. You dry out on land and recover in the canals, where the current pushes you. Hop with the arrow keys or W, A, S, D, and dive under the boats with Space. On a touch screen: swipe to hop and tap to dive. The wetter you arrive, the more points you get."
+msgstr "Salta hasta el mercado, toma una flor de cempasúchil y llévala a tu altar. Con tres flores terminas el nivel. En tierra te secas y en los canales te recuperas, pero la corriente te empuja. Salta con las flechas o W, A, S, D, y pasa por debajo de las trajineras con la barra espaciadora. En una pantalla táctil: desliza para saltar y toca para zambullirte. Cuanto más mojado llegues, más puntos ganas."
 
 #: src/pages/GamePage.tsx
 msgid "How to play"
@@ -133,6 +185,10 @@ msgstr "Niveles completados"
 msgid "Life lost"
 msgstr "Vida perdida"
 
+#: src/games/core/registry.ts
+msgid "Lines cleared"
+msgstr "Líneas completadas"
+
 #: src/pages/GamePage.tsx
 msgid "Lives"
 msgstr "Vidas"
@@ -143,16 +199,12 @@ msgid "Loading…"
 msgstr "Cargando…"
 
 #: src/games/core/registry.ts
-msgid "Move and shoot to stop the invasion."
-msgstr "Muévete y dispara para detener la invasión."
+msgid "Longest rally"
+msgstr "Peloteo más largo"
 
 #: src/games/core/registry.ts
 msgid "Move the paddle with the arrow keys, A/D, the mouse or by dragging on a touch screen. Launch the ball with Space, a click or a tap. Catch blue capsules for power-ups and avoid the red ones!"
 msgstr "Mueve la paleta con las flechas, A/D, el mouse o arrastrando en una pantalla táctil. Lanza la pelota con la barra espaciadora, un clic o un toque. ¡Atrapa las cápsulas azules para obtener potenciadores y evita las rojas!"
-
-#: src/games/core/registry.ts
-msgid "Move your paddle to return the ball."
-msgstr "Mueve tu paleta para devolver la pelota."
 
 #: src/games/core/registry.ts
 msgid "Multiball"
@@ -174,10 +226,6 @@ msgstr "¡Nueva puntuación alta! Eres el número {rank}."
 msgid "No scores yet. Be the first!"
 msgstr "Aún no hay puntuaciones. ¡Sé el primero!"
 
-#: src/games/core/registry.ts
-msgid "Pac-Man"
-msgstr "Pac-Man"
-
 #: src/pages/NotFoundPage.tsx
 msgid "Page not found"
 msgstr "Página no encontrada"
@@ -189,6 +237,22 @@ msgstr "Pausar"
 #: src/games/shared/GameOverlay.tsx
 msgid "Paused"
 msgstr "Pausa"
+
+#: src/games/core/registry.ts
+msgid "Pieces placed"
+msgstr "Piezas colocadas"
+
+#: src/games/core/registry.ts
+msgid "Piñatas broken"
+msgstr "Piñatas rotas"
+
+#: src/games/core/registry.ts
+msgid "Piñatas come down on ropes: break them with your slingshot before one touches the roof. Catch the candy without dropping any to light the lanterns; each one multiplies what candy is worth, up to five times. Dodge or shoot the firecrackers the little devils drop. Move with the left and right arrows, A/D or the mouse, and hold Space or the mouse button to shoot. On a touch screen: drag to move and shoot."
+msgstr "Las piñatas bajan colgadas de cuerdas: rómpelas con tu resortera antes de que una toque la azotea. Atrapa los dulces sin dejar caer ninguno para encender los faroles; cada uno multiplica lo que valen los dulces, hasta cinco veces. Esquiva los petardos que sueltan los diablitos, o dispárales. Muévete con las flechas izquierda y derecha, A/D o el mouse, y mantén presionada la barra espaciadora o el botón del mouse para disparar. En una pantalla táctil: arrastra para moverte y disparar."
+
+#: src/games/core/registry.ts
+msgid "Piñatazo"
+msgstr "Piñatazo"
 
 #: src/components/GameCard.tsx
 msgid "Play"
@@ -215,10 +279,6 @@ msgid "Power-ups collected"
 msgstr "Potenciadores recogidos"
 
 #: src/games/shared/GameOverlay.tsx
-msgid "Press “Start New Game” to begin"
-msgstr "Presiona “Iniciar nuevo juego” para comenzar"
-
-#: src/games/shared/GameOverlay.tsx
 msgid "Press Space or tap to launch"
 msgstr "Presiona Espacio o toca para lanzar"
 
@@ -228,8 +288,8 @@ msgid "Resume"
 msgstr "Reanudar"
 
 #: src/games/core/registry.ts
-msgid "Rotate and move the falling pieces to complete lines."
-msgstr "Gira y mueve las piezas que caen para completar líneas."
+msgid "Returns"
+msgstr "Devoluciones"
 
 #: src/pages/GamePage.tsx
 msgid "Score"
@@ -264,20 +324,12 @@ msgid "Sound: On"
 msgstr "Sonido: encendido"
 
 #: src/games/core/registry.ts
-msgid "Space Invaders"
-msgstr "Space Invaders"
-
-#: src/games/core/registry.ts
 msgid "Stack falling blocks and clear lines."
 msgstr "Apila bloques que caen y elimina líneas."
 
 #: src/pages/GamePage.tsx
 msgid "Start New Game"
 msgstr "Iniciar nuevo juego"
-
-#: src/games/core/registry.ts
-msgid "Steer through the maze and avoid the ghosts."
-msgstr "Recorre el laberinto y evita a los fantasmas."
 
 #: src/components/ScoreSubmission.tsx
 msgid "Submit score"
@@ -332,6 +384,7 @@ msgid "Too many requests. Please wait a moment and try again."
 msgstr "Demasiadas solicitudes. Espera un momento e inténtalo de nuevo."
 
 #: src/components/Leaderboard.tsx
+#: src/components/ScoreSubmission.tsx
 msgid "Top 5"
 msgstr "Top 5"
 
@@ -344,6 +397,14 @@ msgstr "Intentar de nuevo"
 msgid "We couldn't find that."
 msgstr "No pudimos encontrar eso."
 
+#: src/games/core/registry.ts
+msgid "Xolo"
+msgstr "Xolo"
+
+#: src/games/core/registry.ts
+msgid "You are a hungry street dog. Eat all the crumbs to finish the level without letting the cats catch you. The black cat runs straight at you, the cream one aims ahead of you, the ginger one cuts you off at the next corner, and the white one wanders. Each corner has a chile: bite it and for a few seconds the cats are scared and you can catch them for 200, 400, 800 and 1,600 points. Fruit appears twice per level, and you get an extra life at 10,000 points. The alley that leaves the market comes back in on the opposite side. Move with the arrow keys or WASD. On a touch screen: swipe to turn."
+msgstr "Eres un perro callejero con hambre. Cómete todas las migajas para terminar el nivel sin que te atrapen los gatos. El negro corre directo hacia ti, el crema apunta delante de ti, el anaranjado te corta el paso en la siguiente esquina y el blanco anda sin rumbo. En cada esquina hay un chile: muérdelo y por unos segundos los gatos se asustan y puedes atraparlos por 200, 400, 800 y 1,600 puntos. Aparece fruta dos veces por nivel y ganas una vida extra a los 10,000 puntos. El callejón que sale del mercado vuelve a entrar por el lado opuesto. Muévete con las flechas o WASD. En una pantalla táctil: desliza para dar vuelta."
+
 #: src/games/shared/GameOverlay.tsx
 msgid "You win!"
 msgstr "¡Ganaste!"
@@ -351,6 +412,10 @@ msgstr "¡Ganaste!"
 #: src/components/ScoreSubmission.tsx
 msgid "Your name"
 msgstr "Tu nombre"
+
+#: src/games/core/registry.ts
+msgid "Your points"
+msgstr "Tus puntos"
 
 #: src/i18n/errors.ts
 msgid "Your score couldn't be verified, so it can't be added to the leaderboard."

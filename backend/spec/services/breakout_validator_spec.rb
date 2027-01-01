@@ -81,7 +81,7 @@ RSpec.describe Scores::Validator do
   end
 
   it "falls back to generic checks for games without a dedicated validator" do
-    other = create(:game, slug: "pong")
+    other = create(:game, slug: "another-game")
     r = create(:game_run, game: other, started_at: 60.seconds.ago)
     expect(described_class.call(other, r, 5, {})).to eq([])
     expect(described_class.call(other, r, 5, "x")).to eq(["invalid_stats"])
