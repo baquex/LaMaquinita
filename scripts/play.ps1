@@ -13,7 +13,12 @@ function Fail($msg) {
   exit 1
 }
 
-function Docker-Ready { docker info *> $null; return ($LASTEXITCODE -eq 0) }
+function Docker-Ready {
+  # Windows PowerShell 5.1 turns redirected stderr into a terminating error under "Stop".
+  $ErrorActionPreference = "Continue"
+  docker info *> $null
+  return ($LASTEXITCODE -eq 0)
+}
 
 if (-not (Get-Command docker -ErrorAction SilentlyContinue)) {
   Fail "Docker is not installed. Install Docker Desktop first: https://www.docker.com/products/docker-desktop/"
